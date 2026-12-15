@@ -16,7 +16,7 @@ An end-to-end retail data analytics project integrating a **PostgreSQL** databas
 
 ## Live SQL-to-Excel Pipeline Demo
 
-
+sha256:279506d3d8c89f83a0899f80ca623e514c4bbe5b691d16a209f3eb005402d18c
 
 
 
