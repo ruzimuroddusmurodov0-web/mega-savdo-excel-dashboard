@@ -15,9 +15,9 @@ An end-to-end retail data analytics project integrating a **PostgreSQL** databas
 - `Mega_Savdo_Dashboard.xlsx` — Interactive Excel workbook containing PivotTables, PivotCharts, and Slicers.
 
 ## Live SQL-to-Excel Pipeline Demo
+https://github.com/ruzimuroddusmurodov0-web/mega-savdo-excel-dashboard/releases/download/v1.0/live_video.mp4
 
-sha256:279506d3d8c89f83a0899f80ca623e514c4bbe5b691d16a209f3eb005402d18c
-
+[▶ Watch Live SQL-to-Excel Pipeline Demo (28.9 MB)](https://github.com/ruzimuroddusmurodov0-web/mega-savdo-excel-dashboard/releases/download/v1.0/live_video.mp4)
 
 
 
