@@ -1,18 +1,17 @@
-# Mega Savdo — Excel Sales & Financial Analytics Dashboard
+# SuperMarket Sales Analytics — SQL & Excel Dashboard
 
-This repository contains an end-to-end retail data analysis project and interactive Excel dashboard built for **Mega Savdo**. The workbook spans **13 worksheets** and **982 cleaned records**, solving 41 practical business and financial analytics tasks.
+An end-to-end retail data analytics project integrating a **PostgreSQL** database (`35` analytical SQL queries and a production `VIEW`) with an interactive **Microsoft Excel** dashboard covering **1,001 retail transactions** across **Alex, Cairo, and Giza** branches.
 
 <img width="1507" height="807" alt="dashboard_preview png (2)" src="https://github.com/user-attachments/assets/d33b2ef9-9c7a-4a6e-96ae-581fb6f111cb" />
 
-
-
-## Key Features & Analytical Scope
-- **Data Cleaning & Standardization:** Used `TRIM`, `PROPER`, `CLEAN`, and `SUBSTITUTE` to normalize raw text fields, dates, and product categories.
-- **Data Modeling & Lookup Logic:** Connected product, branch, and manager tables using `XLOOKUP`, `VLOOKUP`, `IF`, `IFS`, `AND`, and `OR`.
-- **KPI & Conditional Aggregations:** Calculated branch revenue, average order value, and target achievement rates via `SUMIFS`, `COUNTIFS`, `AVERAGEIFS`, and `MAXIFS`.
-- **Financial Modeling:** Performed loan/installment calculations and sensitivity scenarios using `PMT`, Goal Seek, and Scenario Manager.
-- **Interactive Dashboard:** Built dynamic PivotTables, PivotCharts, KPI cards, and Slicers for filtering performance across months, branches, and product categories.
+## Key Features & Technical Workflow
+- **PostgreSQL Analysis (`supermarket_sql_analysis.sql`):** Wrote 35 business queries analyzing branch revenue, product line performance, customer segments (*Member* vs. *Normal*), payment methods (*Cash*, *Credit card*, *Ewallet*), and monthly sales trends.
+- **Dynamic Database `VIEW`:** Built a clean analytical `VIEW` to aggregate and structure raw transactional records for seamless BI reporting.
+- **Live SQL-to-Excel Pipeline:** Connected Excel directly to the PostgreSQL `VIEW` so all KPI cards and charts update automatically via **Data → Refresh All** when new records are inserted into the database.
+- **Interactive Excel Dashboard:** Designed executive KPI cards (*Total Transactions*, *Total Sales*, *Average Sales*), PivotCharts, and Slicers for multi-dimensional filtering.
 
 ## Repository Structure
-- `Mega_Savdo_Dashboard.xlsx` — Complete 13-sheet Excel workbook containing cleaned datasets, analytical solutions, and the interactive dashboard.
-- `dashboard_preview.png` — Visual preview of the main executive dashboard.
+- `supermarket_sql_analysis.sql` — 35 analytical SQL queries and the `CREATE VIEW` definition.
+- `Mega_Savdo_Dashboard.xlsx` — Interactive Excel workbook containing PivotTables, PivotCharts, and Slicers.
+
+## Live SQL-to-Excel Pipeline Demo
