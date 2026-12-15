@@ -2,7 +2,9 @@
 
 This repository contains an end-to-end retail data analysis project and interactive Excel dashboard built for **Mega Savdo**. The workbook spans **13 worksheets** and **982 cleaned records**, solving 41 practical business and financial analytics tasks.
 
-![Mega Savdo Dashboard](dashboard_preview.png)
+<img width="1507" height="807" alt="dashboard_preview png (2)" src="https://github.com/user-attachments/assets/d33b2ef9-9c7a-4a6e-96ae-581fb6f111cb" />
+
+
 
 ## Key Features & Analytical Scope
 - **Data Cleaning & Standardization:** Used `TRIM`, `PROPER`, `CLEAN`, and `SUBSTITUTE` to normalize raw text fields, dates, and product categories.
